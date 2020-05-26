@@ -1,3 +1,5 @@
+### _!! IMPORTANT !! For this version, server must run as operator shell. If u are under development, please not close running shell with LaraveX process._
+***
 #### Some time, your pc has many problem with manage all process. Read this page for manage some problem error by server running and other LaraveX components
 
 #### 1) 502 Bad Gateway
