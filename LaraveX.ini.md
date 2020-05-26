@@ -1,6 +1,4 @@
-Welcome to the LaraveX ini!
-
-Below defalut configuration of your LaraveX.ini file 😎
+## Below defalut configuration of your LaraveX.ini file 😎
 
 ```ini
 [server]
