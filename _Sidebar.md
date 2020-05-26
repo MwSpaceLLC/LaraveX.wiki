@@ -1,5 +1,5 @@
 * [**FIRST INSTALLATION**](https://github.com/MwSpaceLLC/LaraveX/wiki/First-Installation-or-New-Folder!)
-* [LINK PHP PROJECT](https://github.com/MwSpaceLLC/LaraveX/wiki/Link-New-Project)
+* [LINK PHP PROJECT](https://github.com/MwSpaceLLC/LaraveX/wiki/Link-New-Php7-Project-With-Composer)
 * LINK NODE PROJECT
 * ADD NEW DATABASE
 * CHANGE PHP VERSION
