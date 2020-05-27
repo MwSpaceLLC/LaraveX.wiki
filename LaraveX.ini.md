@@ -38,3 +38,14 @@ U can add this LaraveX.ini in the MAIN FOLDER with the LaraveX.exe like as follo
 ### nginx sites [sites]
 - This is the interface to manage nginx sites
 !! if u add and remove line, system auto update windows Hosts file and Nginx .conf listener
+
+### override [server]
+- This is the interface to manage laravex listener
+!! if u want to DISABLE HOSTS WINDOWS MANAGER & NGINX AUTO-CONFIG, u simply add this line:
+
+```ini
+
+[server]
+override = false
+
+```
