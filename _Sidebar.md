@@ -5,4 +5,4 @@
 * CHANGE PHP VERSION
 * MANAGE PHP EXTENSIONS
 * EXTERNAL USB DEVICE
-* [ERROR SERVER ISSUE](https://github.com/MwSpaceLLC/LaraveX/wiki/Resolve-Small-Error)
+* [SERVER ERROR ISSUE](https://github.com/MwSpaceLLC/LaraveX/wiki/Resolve-Small-Error)
