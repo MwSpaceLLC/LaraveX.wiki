@@ -2,7 +2,7 @@
 ***
 #### Some time, your pc has many problem with manage all process. Read this page for manage some problem error by server running and other LaraveX components
 
-#### 1) 502 Bad Gateway
+### 1) 502 Bad Gateway
 
 ![image](https://user-images.githubusercontent.com/29952045/82957588-a423e680-9fb3-11ea-8014-b1dfbc057a7f.png)
 
@@ -16,3 +16,20 @@ If u want to try fix,  type `laravex fresh` to reload all system process:
 
 ![image](https://user-images.githubusercontent.com/29952045/82957803-30cea480-9fb4-11ea-9477-3f497550f18c.png)
 
+### 2) No input file specified.
+
+![image](https://user-images.githubusercontent.com/29952045/83025146-2e5d6080-a02f-11ea-8968-8fb6f46c70a0.png)
+
+Is possible to have this errors when Nginx proxy not found project dir correctly (wrong dir in LaraveX.ini).
+
+Remember to link correctly project, below wrong dir for project zohan.io: 
+
+![image](https://user-images.githubusercontent.com/29952045/83026482-9613ab80-a02f-11ea-9ee3-6c33c11b1141.png)
+
+In this case, this project is based on Laravel, and main folder is public, we try to re-link project:
+
+![image](https://user-images.githubusercontent.com/29952045/83027552-86489700-a030-11ea-8831-adc50c799392.png)
+
+After run `ADMINISTRATOR` prompt, u can navigate to dir and link & fresh: `laravex link . zohan.io` & `laravex fresh`
+
+![image](https://user-images.githubusercontent.com/29952045/83027482-75982100-a030-11ea-9687-1296aef0bbbf.png)
