@@ -33,3 +33,9 @@ In this case, this project is based on Laravel, and main folder is public, we tr
 After run `ADMINISTRATOR` prompt, u can navigate to dir and link & fresh: `laravex link . zohan.io` & `laravex fresh`
 
 ![image](https://user-images.githubusercontent.com/29952045/83027482-75982100-a030-11ea-9687-1296aef0bbbf.png)
+
+### 3) Domain (or dns) is not linkable
+
+![image](https://user-images.githubusercontent.com/29952045/83207386-61007980-a153-11ea-9937-928dbf0868ce.png)
+
+This is generic error when your prompt not is in nginx php/html hostable project. This prevent accidental link in wrong folder
