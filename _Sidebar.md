@@ -7,4 +7,5 @@
 * MANAGE PHP EXTENSIONS
 * EXTERNAL USB DEVICE
 * RUN NVIDIA COMPILER
+* TIPS AND TRICKS
 * [SERVER ERROR ISSUE](https://github.com/MwSpaceLLC/LaraveX/wiki/Resolve-Small-Error)
