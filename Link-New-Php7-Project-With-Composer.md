@@ -9,7 +9,9 @@ Now create new awesome project: `composer create-project --prefer-dist laravel/l
 
 ![image](https://user-images.githubusercontent.com/29952045/82956588-64f49600-9fb1-11ea-8209-7c46043f03bd.png)
 
-Fantastic guys! Now change dir in to a public cd  and symply link current to server: `laravex link . awesome.com`
+Fantastic guys! Now change dir in to a public cd and 
+
+symply link current to server: `laravex link . awesome.com`
 
 ![image](https://user-images.githubusercontent.com/29952045/82957122-991c8680-9fb2-11ea-9be7-542801bed9b3.png)
 
