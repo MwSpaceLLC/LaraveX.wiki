@@ -12,11 +12,11 @@ Then, i must run an prompt with admin privileges for run in this folder (program
 
 ![image](https://user-images.githubusercontent.com/29952045/82960079-ad17b680-9fb9-11ea-9fbd-62ad6de61603.png)
 
-Now U can change dir to laravex exe and run `laravex start`. If the system ask firewall, u must share access for correct work
+Now U can change dir to laravex exe and run `laravex`. If the system ask firewall, u must share access for correct work
 
 ![image](https://user-images.githubusercontent.com/29952045/82960207-17c8f200-9fba-11ea-8bd5-44e198fed980.png)
 
-##### !! For stop program correctly, open another prompt and type `laravex stop`:
+##### !! For stop program correctly, open another prompt and type `CTRL+C:
 
 ![image](https://user-images.githubusercontent.com/29952045/82960377-9f166580-9fba-11ea-8d3f-07ee978ce38c.png)
 
