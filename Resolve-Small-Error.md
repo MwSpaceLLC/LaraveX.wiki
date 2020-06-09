@@ -39,3 +39,14 @@ After run `ADMINISTRATOR` prompt, u can navigate to dir and link & fresh: `larav
 ![image](https://user-images.githubusercontent.com/29952045/83207386-61007980-a153-11ea-9937-928dbf0868ce.png)
 
 This is generic error when your prompt not is in nginx php/html hostable project. This prevent accidental link in wrong folder
+
+### 4) System.InvalidOperationException
+
+![image](https://user-images.githubusercontent.com/29952045/84206748-2205e880-aab0-11ea-8bf0-cc263ebd6b30.png)
+
+This error is probably caused by an incorrect sites in the LaraveX.ini file or nginx issue general error:
+
+Firstm Check your LaraveX.ini file sites folder exists:
+![image](https://user-images.githubusercontent.com/29952045/84206862-5a0d2b80-aab0-11ea-8a04-01fd27f9cd8b.png)
+
+After, try to restart windows machine:
