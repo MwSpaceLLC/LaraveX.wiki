@@ -1,11 +1,11 @@
-* [**FIRST INSTALLATION**](https://github.com/MwSpaceLLC/LaraveX/wiki/First-Installation-or-New-Folder!)
-* [LINK PHP PROJECT](https://github.com/MwSpaceLLC/LaraveX/wiki/Link-New-Php7-Project-With-Composer)
-* [LINK NODE PROJECT](https://github.com/MwSpaceLLC/LaraveX/wiki/Link-New-Node-Project-With-npm)
-* [WIN HOSTS MANAGER](https://github.com/MwSpaceLLC/LaraveX/wiki/Windows-Hosts-Manager-(automate))
-* [ADD NEW DATABASE](https://github.com/MwSpaceLLC/LaraveX/wiki/Windows-Hosts-Manager-(automate))
+* [**_FIRST INSTALLATION_**](https://github.com/MwSpaceLLC/LaraveX/wiki/First-Installation-or-New-Folder!)
+* [_LINK PHP PROJECT_](https://github.com/MwSpaceLLC/LaraveX/wiki/Link-New-Php7-Project-With-Composer)
+* [_LINK NODE PROJECT_](https://github.com/MwSpaceLLC/LaraveX/wiki/Link-New-Node-Project-With-npm)
+* [_WIN HOSTS MANAGER_](https://github.com/MwSpaceLLC/LaraveX/wiki/Windows-Hosts-Manager-(automate))
+* [_ADD NEW DATABASE_](https://github.com/MwSpaceLLC/LaraveX/wiki/MySQL-Login-&-Create-Database)
 * CHANGE PHP VERSION
 * MANAGE PHP EXTENSIONS
 * EXTERNAL USB DEVICE
 * RUN NVIDIA COMPILER
 * TIPS AND TRICKS
-* [SERVER ERROR ISSUE](https://github.com/MwSpaceLLC/LaraveX/wiki/Resolve-Small-Error)
+* [_SERVER ERROR ISSUE_](https://github.com/MwSpaceLLC/LaraveX/wiki/Resolve-Small-Error)
