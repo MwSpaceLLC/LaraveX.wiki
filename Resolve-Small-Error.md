@@ -49,4 +49,28 @@ This error is probably caused by an incorrect sites in the LaraveX.ini file or n
 Firstm Check your LaraveX.ini file sites folder exists:
 ![image](https://user-images.githubusercontent.com/29952045/84206862-5a0d2b80-aab0-11ea-8a04-01fd27f9cd8b.png)
 
-After, try to restart windows machine:
+After, try to restart windows machine.
+
+### 5) Payload Too Large
+
+U must update php & nginx post size listener:
+
+First, go to your LARAVEX installation: 
+
+![image](https://user-images.githubusercontent.com/29952045/92610202-b8b49200-f2b7-11ea-8368-3b4caac21c1e.png)
+
+Then, change in **php/php.ini.def** your php value, example:
+
+```
+post_max_size = 6G
+upload_max_filesize = 4G
+memory_limit = 8G
+```
+
+Now, update NGINX server parameter **nginx/conf/nginx.conf** example:
+
+```
+  client_max_body_size 1024M;
+```
+
+Perfect! u must reboot your LARAVEX server to reload new parameter!
