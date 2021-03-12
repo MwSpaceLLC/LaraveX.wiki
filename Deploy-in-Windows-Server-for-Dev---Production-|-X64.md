@@ -14,4 +14,6 @@
 
 ![image](https://user-images.githubusercontent.com/29952045/111008689-efb44f00-8391-11eb-8338-2cbe190950f6.png)
 
-> If u see this error, u must add win runtime, go in **assets/VC_redist.x64.exe** and run it: 
+> If u see this error, u must add win runtime, go in **assets/VC_redist.x64.exe**, run it and REBOOT SYSTEM: 
+
+![image](https://user-images.githubusercontent.com/29952045/111008797-2c804600-8392-11eb-890f-0cbf7e16c36f.png)
